@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+venv/.env
+venv/cookies
+venv/dl/
+*.webm
+*.m4a
+*.mp4
+*.part
+venv-stable.zip
